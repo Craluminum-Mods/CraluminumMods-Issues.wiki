@@ -1,8 +1,8 @@
-## Links
+### Links
 [VSModDB](https://mods.vintagestory.at/iwpei)
-## Description
+### Description
 Adds the ability to place almost any item (except powdered and crushed ones) on the ground.
-## Useful information
+### Useful information
 |Layout|Item|
 |-|-|
 |Halves|Arrow|
