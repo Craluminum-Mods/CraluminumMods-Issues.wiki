@@ -15,6 +15,7 @@ Adds the ability to place almost any item (except powdered and crushed ones) on 
 |Halves|Saw blades|
 |Halves|Scythe heads|
 |Halves|Shovel heads: Metal|
+|Quadrants|`Food` (almost any)|
 |Quadrants|Arrow heads|
 |Quadrants|Axe heads|
 |Quadrants|Bamboo stakes|
@@ -56,6 +57,7 @@ Adds the ability to place almost any item (except powdered and crushed ones) on 
 |Quadrants|Spear heads|
 |Quadrants|Tree seeds|
 |SingleCenter|Cloth|
+|SingleCenter|Bowstaves|
 |SingleCenter|Large gear section|
 |SingleCenter|Sail|
 |SingleCenter|Stick|
@@ -67,3 +69,4 @@ There are items that can only be placed with item/items already placed, these ar
 - Poultices
 - Seeds
 - Tree seeds
+- Dough
