@@ -62,12 +62,6 @@ Adds the ability to place almost any item (except powdered and crushed ones) on 
 |SingleCenter|Sail|
 |SingleCenter|Stick|
 
-### Compatibility
-* [Advanced Backpack Construction System](https://mods.vintagestory.at/show/mod/157)
-* [SpecializedBags](https://mods.vintagestory.at/show/mod/356)
-* [BackpackPack](https://mods.vintagestory.at/show/mod/1061)
-* [BackpackPackPlus](https://mods.vintagestory.at/show/mod/1060)
-
 ### Note
 There are items that can only be placed with item/items already placed, these are:
 - Gears (rusty, temporal)
@@ -76,4 +70,3 @@ There are items that can only be placed with item/items already placed, these ar
 - Seeds
 - Tree seeds
 - Dough
-
