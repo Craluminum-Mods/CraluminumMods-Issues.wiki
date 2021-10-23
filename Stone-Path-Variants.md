@@ -32,3 +32,6 @@ Examples for sandstone variant (any soil can be used):
 * Suevite
 * Tuff (not in game yet)
 * White marble
+
+### Trivia
+Every overlay is actually 80/255 opacity image of original texture
