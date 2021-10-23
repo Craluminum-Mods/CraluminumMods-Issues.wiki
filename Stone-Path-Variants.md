@@ -1,5 +1,5 @@
 ### Crafting
-Examples for sandstone variant:
+Examples for sandstone variant (any soil can be used):
 #### Stone path
 ![2021-10-19_00-56](https://user-images.githubusercontent.com/69315569/137812243-a04c9395-9bbc-463e-bfb8-1d972c41ee0d.png)
 ![2021-10-19_00-56_1](https://user-images.githubusercontent.com/69315569/137812244-dc6fd40f-25c4-45a3-8767-3f03321fd5ff.png)
