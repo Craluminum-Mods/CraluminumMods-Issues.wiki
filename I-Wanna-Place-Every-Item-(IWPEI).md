@@ -60,7 +60,6 @@ Adds the ability to place almost any item (except powdered and crushed ones) on 
 |SingleCenter|Bowstaves|
 |SingleCenter|Large gear section|
 |SingleCenter|Sail|
-|SingleCenter|Stick|
 
 ### Note
 There are items that can only be placed with item/items already placed, these are:
