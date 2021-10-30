@@ -8,3 +8,4 @@ This mod adds piles using new [GroundStorable](https://www.vintagestory.at/blog.
 |Beeswax     |132 |~51 |~6732 |
 |Metal chain |16  |47  |725   |
 |Bone        |128 |5   |640   |
+|Stick       |128 |6   |768   |
