@@ -2,7 +2,7 @@
 [VSModDB](https://mods.vintagestory.at/iwpei)
 ### Description
 Adds the ability to place almost any item (except powdered and crushed ones) on the ground.
-### Useful information
+### Useful information (1.0.6)
 |Layout|Item|
 |-|-|
 |Halves|Arrow|
@@ -18,13 +18,9 @@ Adds the ability to place almost any item (except powdered and crushed ones) on 
 |Quadrants|`Food` (almost any)|
 |Quadrants|Arrow heads|
 |Quadrants|Axe heads|
-|Quadrants|Bamboo stakes|
-|Quadrants|Chute section|
 |Quadrants|Crystalized ores (graded)|
 |Quadrants|Fat|
 |Quadrants|Feather|
-|Quadrants|Flax fibers|
-|Quadrants|Flax twine|
 |Quadrants|Gears (rusty, temporal)|
 |Quadrants|Gems|
 |Quadrants|Hammer heads|
@@ -56,7 +52,6 @@ Adds the ability to place almost any item (except powdered and crushed ones) on 
 |Quadrants|Solder bars|
 |Quadrants|Spear heads|
 |Quadrants|Tree seeds|
-|SingleCenter|Cloth|
 |SingleCenter|Bowstaves|
 |SingleCenter|Large gear section|
 |SingleCenter|Sail|
