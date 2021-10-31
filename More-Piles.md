@@ -5,7 +5,9 @@ Adds piles using new [GroundStorable](https://www.vintagestory.at/blog.html/news
 ### Useful information
 |Pile|Stacking capacity|Cubes (per item)|Cubes (total)|
 |-|-|-|-|
-|Beeswax     |132 |~51 |~6732 |
-|Metal chain |16  |47  |752   |
-|Bone        |128 |5   |640   |
-|Stick       |128 |6   |768   |
+|Beeswax       |132 |~51 |~6732 |
+|Bamboo stakes |128 |2   |256   |
+|Bone          |128 |5   |640   |
+|Cloth         |12  |1   |48    |
+|Metal chain   |16  |47  |752   |
+|Stick         |128 |6   |768   |
