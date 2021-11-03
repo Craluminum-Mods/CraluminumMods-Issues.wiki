@@ -11,7 +11,7 @@ Adds piles using [[Ground Storable|https://www.vintagestory.at/blog.html/news/th
 |Beeswax       |64  |20  |1280  |
 |Bone          |128 |5   |640   |
 |Chute section |8   |4   |32    |
-|Cloth         |12  |1   |48    |
+|Cloth         |12  |4   |48    |
 |Flax fibers   |128 |9   |1152  |
 |Flax twine    |64  |3   |192   |
 |Metal chain   |16  |47  |752   |
