@@ -6,7 +6,7 @@ Adds piles using [[Ground Storable|https://www.vintagestory.at/blog.html/news/th
 
 |Useful information (1.0.4)|||||
 |-|-|-|-|-|
-|**Pile**|**Stacking capacity**|**Quantity** (per element|**Cubes** (per item)|**Cubes** (total)|
+|**Pile**|**Stacking capacity**|**Quantity** (per element)|**Cubes** (per item)|**Cubes** (total)|
 |Bamboo stakes |128 |1 |2   |256   |
 |Beeswax       |64  |1 |20  |1280  |
 |Bone          |128 |1 |5   |640   |
