@@ -13,6 +13,6 @@ Adds piles using [[Ground Storable|https://www.vintagestory.at/blog.html/news/th
 |Chute section |8   |1 |4   |32    |
 |Cloth         |12  |1 |4   |48    |
 |Flax fibers   |128 |1 |9   |1152  |
-|Flax twine    |64  |3   |192   |
-|Metal chain   |16  |47  |752   |
-|Stick         |128 |6   |768   |
+|Flax twine    |64  |1 |3   |192   |
+|Metal chain   |16  |1 |47  |752   |
+|Stick         |128 |1 |6   |768   |
