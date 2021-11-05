@@ -6,13 +6,13 @@ Adds piles using [[Ground Storable|https://www.vintagestory.at/blog.html/news/th
 
 |Useful information (1.0.4)||||
 |-|-|-|-|
-|**Pile**|**Stacking capacity**|**Cubes** (per item)|**Cubes** (total)|
-|Bamboo stakes |128 |2   |256   |
-|Beeswax       |64  |20  |1280  |
-|Bone          |128 |5   |640   |
-|Chute section |8   |4   |32    |
-|Cloth         |12  |4   |48    |
-|Flax fibers   |128 |9   |1152  |
+|**Pile**|**Stacking capacity**|**Items per element**|**Cubes** (per item)|**Cubes** (total)|
+|Bamboo stakes |128 |1 |2   |256   |
+|Beeswax       |64  |1 |20  |1280  |
+|Bone          |128 |1 |5   |640   |
+|Chute section |8   |1 |4   |32    |
+|Cloth         |12  |1 |4   |48    |
+|Flax fibers   |128 |1 |9   |1152  |
 |Flax twine    |64  |3   |192   |
 |Metal chain   |16  |47  |752   |
 |Stick         |128 |6   |768   |
