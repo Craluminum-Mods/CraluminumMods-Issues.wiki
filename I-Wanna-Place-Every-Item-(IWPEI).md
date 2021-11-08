@@ -33,7 +33,7 @@ Adds the ability to place almost any item (except powdered and crushed ones) on 
 |Quadrants|Metal bits|
 |Quadrants|Metal lamellae|
 |Quadrants|Metal scales|
-|Quadrants|N/A|Poultices|
+|Quadrants|Poultices|
 |Quadrants|Nuggets|
 |Quadrants|Ore chunks (graded)|
 |Quadrants|Ore chunks (ungraded)|
